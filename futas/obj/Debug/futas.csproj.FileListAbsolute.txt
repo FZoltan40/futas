@@ -1,0 +1,8 @@
+D:\Desktop\2025_2026\11AIKT\C#\futas\futas\bin\Debug\futas.exe.config
+D:\Desktop\2025_2026\11AIKT\C#\futas\futas\bin\Debug\futas.exe
+D:\Desktop\2025_2026\11AIKT\C#\futas\futas\bin\Debug\futas.pdb
+D:\Desktop\2025_2026\11AIKT\C#\futas\futas\obj\Debug\futas.csproj.AssemblyReference.cache
+D:\Desktop\2025_2026\11AIKT\C#\futas\futas\obj\Debug\futas.csproj.CoreCompileInputs.cache
+D:\Desktop\2025_2026\11AIKT\C#\futas\futas\obj\Debug\futas.exe
+D:\Desktop\2025_2026\11AIKT\C#\futas\futas\obj\Debug\futas.pdb
+D:\Desktop\2025_2026\11AIKT\C#\futas\futas\obj\Debug\futas.exe.config
